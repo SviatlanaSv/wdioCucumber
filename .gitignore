@@ -1,0 +1,12 @@
+node_modules/
+.allure/
+.report/
+.logs/
+coverage/
+dist/
+*.log
+.env*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
